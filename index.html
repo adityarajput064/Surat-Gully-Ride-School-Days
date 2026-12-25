@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>Surat Gully Ride - School Days</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><div><small>GUJARAT ARCADE · SCHOOL DAYS</small><h1>Surat Gully Ride</h1></div><details id="settings"><summary aria-label="Settings">⚙️ Settings</summary><div class="settingsPanel">
+<button id="sound">🔇 Sound</button>
+<label>Vehicle <select id="vehicleSelect"><option value="bike">Bike</option><option value="scooter">Scooter</option><option value="car">Car</option><option value="suv">SUV</option><option value="auto">Rickshaw</option><option value="truck">Truck</option><option value="bus">Bus</option></select></label>
+<label>Camera <select id="cameraSelect"><option value="chase">Third person</option><option value="wide">Wide view</option><option value="front">Front view</option><option value="first">Driver view</option></select></label>
+<button id="exitVehicle">🚶 Get off / enter vehicle</button>
+<label><input id="tiltEnabled" type="checkbox"> Tilt steering</label>
+<button id="calibrateTilt">Calibrate tilt</button>
+<label> Tilt sensitivity <input id="tiltSensitivity" type="range" min="10" max="45" value="25"></label>
+<button id="editHud">✥ Arrange HUD</button>
+<button id="resetHud">Reset HUD</button>
+<small id="tiltStatus" role="status">Touch steering active</small>
+<label>Lighting <select id="timeOfDay"><option value="morning">Morning</option><option value="afternoon" selected>Afternoon</option><option value="sunset">Sunset</option><option value="night">Night</option></select></label>
+<button id="rainToggle">🌧 Rain off</button><button id="weather">☀️ Dry road</button>
+<label>Volume <input id="volume" type="range" min="0" max="100" value="65"></label>
+<label><input id="voice" type="checkbox"> Speak friend dialogue</label></div></details></header>
+<div class="stage"><canvas id="scene" width="1100" height="650"></canvas>
+<div class="hud"><div><small>SPEED</small><b id="speed">0</b><span> km/h</span></div><div><small>DELIVERED</small><b id="count">0</b></div><div><small>RANK</small><b id="rank">#1</b></div></div>
+<div class="nav"><span id="arrow">↑</span><div><small id="turnHint">Continue straight</small><strong id="dest">Surat Castle</strong><em id="distance">0 m</em></div></div>
+<canvas id="map3d" width="156" height="130" aria-label="Local road map"></canvas>
+<canvas id="atmosphere" width="1100" height="650" aria-hidden="true"></canvas>
+<button id="openMap" class="mapButton">🗺️ Surat Map</button>
+<button id="dismount">🚶 Get off</button>
+<button id="weather" class="weatherButton">☀️ Dry road</button>
+<button id="mobileView" class="mobileView" aria-label="Toggle mobile full screen layout">⛶</button>
+<button id="finishHud" hidden>✓ Save HUD</button>
+<div class="touchControls" aria-label="Touch driving controls">
+ <div class="touchSteer"><button data-key="left" aria-label="Turn left">◀</button><button data-key="right" aria-label="Turn right">▶</button></div>
+ <div class="touchPedals"><button data-key="reverse" aria-label="Reverse">R</button><button data-key="boost" aria-label="Boost">⚡</button><button data-key="brake" aria-label="Brake">Brake</button><button data-key="gas" aria-label="Accelerate">Gas</button></div>
+</div>
+<div id="friendTalk" hidden role="status"></div>
+<div id="orderPanel" class="orderPanel" hidden><div id="orderInfo"></div><div class="orderActions"><button id="acceptOrder">Accept</button><button id="declineOrder">Decline</button><button id="actionOrder" hidden>Pickup</button></div></div>
+<div id="mapPanel" class="mapPanel" hidden><div class="mapCard">
+<header><h2>Surat Landmark Map</h2><button id="closeMap">✕</button></header>
+<p>Landmark chuno aur route set karo. Game map compressed hai.</p>
+<label for="landmarkSearch">Search landmark / area</label><input id="landmarkSearch" placeholder="Dumas, Castle, Pal…">
+<canvas id="cityMap" width="650" height="390"></canvas>
+<label for="landmarkSelect">Destination</label><select id="landmarkSelect"></select>
+<button id="routeSet">Route set karo</button></div></div>
+<div id="impact" hidden>Impact! Brake karke sambhalo.</div>
+<div class="screen" id="screen"><div class="card"><small>સુરત • SCHOOL DAYS</small><h2 id="title">Surat Gully Ride</h2><p id="desc">Apna rider chuno. Roadside classmates se milo aur Surat-inspired zones mein delivery karo.</p><label for="rider">Rider</label> <select id="rider"></select><br><button id="start">Ride shuru karo →</button></div></div></div>
+<div class="controls"><button data-key="left">◀ Left</button><button data-key="brake">Brake</button><button data-key="reverse">▼ Reverse</button><button data-key="gas">▲ Gas</button><button data-key="right">Right ▶</button><button data-key="boost">⚡ Boost</button></div>
+<p class="hint">W / ↑ gas · S / ↓ brake · R reverse (hold) · A D / ← → turn · Shift boost · ⚙️ Settings mein vehicle, weather aur sound.</p>
+<p class="hint" id="physicsStatus" aria-live="off">Grip · Suspension · Braking</p>
+<section><div><small>LOCAL SESSION</small><h2>Ride progress</h2></div><ol id="board"></ol></section>
+<p class="hint">Three.js · Rapier collisions · Surat-inspired fictional road grid. Real GPS locations connected nahi hain.</p></main>
+<script src="vendor/three.min.js"></script>
+<script src="vendor/rapier-browser.js"></script>
+<script src="world3d.js"></script></body></html>
