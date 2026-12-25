@@ -95,3 +95,7 @@ body.mobilePlay{overflow:hidden}
 .hudEditing .hud,.hudEditing .nav,.hudEditing #map3d,.hudEditing #openMap,.hudEditing #dismount,.hudEditing #orderPanel,.hudEditing .touchSteer,.hudEditing .touchPedals{outline:2px dashed #ffc45f;cursor:move;touch-action:none;pointer-events:auto}
 .hudEditing .touchControls{z-index:10}
 .hudEditing .touchControls button{pointer-events:none}
+#installApp[hidden]{display:none}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:clamp(42px,7vw,72px);height:auto;border-radius:18px}
+#installApp{background:#ffc45f;color:#203037}
