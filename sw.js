@@ -1,5 +1,5 @@
-const CACHE='surat-gully-ride-v1';
-const FILES=['./','./index.html','./style.css','./world3d.js','./vendor/three.min.js','./vendor/rapier-browser.js','./manifest.webmanifest','./logo.svg','./icon-192.png','./icon-512.png','./icon-180.png'];
+const CACHE='surat-gully-ride-v2';
+const FILES=['./','./index.html','./style.css','./world3d.js','./vendor/three.min.js','./vendor/rapier-browser.js','./manifest.webmanifest','./logo.svg','./install.js','./icon-192.png','./icon-512.png','./icon-180.png'];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()));
 });
