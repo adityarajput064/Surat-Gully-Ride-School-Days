@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#194d58"/><stop offset="1" stop-color="#102831"/></linearGradient></defs>
+<rect width="512" height="512" rx="98" fill="url(#bg)"/>
+<circle cx="353" cy="137" r="52" fill="#ffc45f"/>
+<path d="M48 290 48 196 90 196 90 154 130 154 130 207 164 207 164 174 208 174 208 258 254 258 254 290Z" fill="#50827e"/>
+<path d="M43 302 43 252 68 252 68 222 92 222 92 252 122 252 122 214 144 214 144 260 192 260 192 302Z" fill="#e2ad65"/>
+<path d="M204 266 Q315 255 338 305 Q360 352 215 480 H64 Q266 344 204 266Z" fill="#e4ad59"/>
+<path d="M219 272 Q322 274 310 315 Q298 357 129 480 H84 Q278 343 219 272Z" fill="#33494d"/>
+<path d="M254 287 275 299 M282 319 267 335 M238 359 208 383 M171 416 131 448" fill="none" stroke="#ffe5ac" stroke-width="9" stroke-linecap="round"/>
+<g stroke="#122930" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="208" cy="227" r="29" fill="#77b1aa"/><circle cx="338" cy="227" r="29" fill="#77b1aa"/>
+<path d="m208 227 43-51 39 51h-82l43-51 63 4 24 47 M314 180l-8-26 23-5"/>
+</g>
+<path d="m236 176 31-14 45 13-13 22-36-8-18 16-20-9Z" fill="#ffb84c" stroke="#122930" stroke-width="7" stroke-linejoin="round"/>
+<path d="m266 162 14-31 22 4 18 24-12 11-19-19-9 22Z" fill="#48a99a" stroke="#122930" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="295" cy="119" r="19" fill="#ffc45f" stroke="#122930" stroke-width="7"/>
+<path d="m302 114 17 4-3 10-16-2Z" fill="#547783"/>
+</svg>
